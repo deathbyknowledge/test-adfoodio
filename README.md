@@ -1,4 +1,4 @@
-# The Adludio Restaurant Concept!
+# Foodio - The Adludio Restaurant Concept!
 
 Greetings! As a potential new-hire we want to put you in charge of your very own restaurant.
 What will you be serving? We don't mind, as long as it's tasty (and completely digital).
@@ -51,10 +51,10 @@ We will use them when we read your code, to try and understand your thought proc
 1. Clone this repository
 2. Checkout a new branch to work on
 3. Make sure you have docker and node installed
-4. Add `api.adfoodio.site` to your hosts. If you are on linux you can use the following command:
+4. Add `api.foodio.site` to your hosts. If you are on linux you can use the following command:
 
 ```bash
-sudo sh -c 'echo "\n127.0.0.1 api.adfoodio.site\n::1 api.adfoodio.site\n" >> /etc/hosts'
+sudo sh -c 'echo "\n127.0.0.1 api.foodio.site\n::1 api.foodio.site\n" >> /etc/hosts'
 ```
 
 5. Run docker-compose up in the project folder
